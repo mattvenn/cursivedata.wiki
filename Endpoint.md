@@ -1,0 +1,1 @@
+The endpoint usually represents a physical robot (in our case a [[polargraph]]). The endpoint contains details about the physical robot like its width and height. The robots fetch data from the endpoint by using the [[api]]

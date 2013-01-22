@@ -1,5 +1,5 @@
 The datastore object stores historical data and has methods to select fresh data and then mark it read.
-They are used by [[generators]] to create the pictures.
+They are used by [[Generator]]s to create the pictures.
 Data is presented as a List of Dicts. Each entry in the list has a timestamp, and some data values. If it's from a COSM source, there will be only one value, called "value".
 
 Data stores have:

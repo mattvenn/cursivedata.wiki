@@ -13,7 +13,7 @@ The sequence is as follows:
 * when some data is added, it becomes "fresh", and the data goes into current data.
 `(current=[d1], historic=[], fresh=true)`
 * the [[Pipeline]] associated with this DataStore may now try and run.
-* * If it can run, it does, and the "current" data is added to the historic data, and current data is cleared.
+    * If it can run, it does, and the "current" data is added to the historic data, and current data is cleared.
 `(current=[], historic=[d1], fresh=false)`
-** If it can't , the data stays in current data, but the store stops being fresh - all the data in it has been examined if not used:
+    * If it can't , the data stays in current data, but the store stops being fresh - all the data in it has been examined if not used:
 `(current=[d1], historic=[], fresh=false)`

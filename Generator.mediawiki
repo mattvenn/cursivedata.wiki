@@ -10,5 +10,5 @@ When the generator is run by a  [[Pipeline]] it can store new state in the gener
 
 As an example:
 * someone might create an algorithm which draws pretty spirals, when given parameter settings and data. This is a Generator, and it has some parameters (each of which has a max/min/default value, and a description). 
-* This Generator might be used by two different people in their [[Pipeline]]s. Each person would have their own [[GeneratorState]] which records the specific parameter settings and internal state for their particular case.
+* This Generator might be used by two different people in their [[Pipeline]]s. Each person would have their own [[GeneratorState]] which records the specific parameter settings and internal state for their pipeline.
 

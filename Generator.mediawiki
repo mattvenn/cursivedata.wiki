@@ -1,10 +1,10 @@
 generators are the things that turn the incoming (or historical) data into SVG images that can then be published direct, or drawn by a plotter.
 
-A [[pipeline]] contains a reference to a generator, and to a generator's state.
+A [[Pipeline]] contains a reference to a generator, and to a generator's state.
 
 When a new generator is created, its details are stored in the generator table. The parameters available to tweak the generator are stored in the parameter table.
 
 When a generator is instantiated, the generator creates its own state and parameters. These are stored in the generator_state table as serialized (json) dicts.
 
-When the generator is run by a  [[pipeline]] it can store new state in the generator_state table, or if its parameters are changed, they are also stored in the same table.
+When the generator is run by a  [[Pipeline]] it can store new state in the generator_state table, or if its parameters are changed, they are also stored in the same table.
 

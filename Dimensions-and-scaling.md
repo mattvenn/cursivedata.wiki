@@ -1,8 +1,10 @@
 THE FUTURE:
 
 The [[endpoint]] knows how big it is; whether it is a physical robot or an animated image for a webpage.
+The endpoint's output SVG preview pictures show how the actual drawing will look when scaled and placed on the endpoint.
 
 [[pipelines]] have their own dimension, that of the SVG canvas that the [[generator]] is drawing on.
+The pipeline's output SVG preview pictures show the output of the generator.
 
 The [[generator]] can get the size of their canvas via the SVG document or from their parent pipeline.
 

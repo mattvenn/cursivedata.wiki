@@ -24,20 +24,36 @@ Now create the virtual environment:
     cd $PROJECT_DIR
     git clone git@github.com:mattvenn/polargraphenergymonitor.git
 
+
+## install mysql_config
+
+sudo apt-get install libmysqlclient-dev
+
+then use mysql -uroot
+create user 'polargraph'@'localhost' identified by 'polargraph';
+create database polargraph;
+grant all on polargraph.* to 'polargraph'@'localhost';
+exit
+
 ## Install some libraries
 The main difficulty is getting the right pySVG version as the classnames have changed :(
 
-    pip install http://pysvg.googlecode.com/svn/branches/oldclassnames/pySVG 
-    pip install Django
-    pip install ipython
-    pip install django-tastypie
-    pip install requests
-    pip install pytz
-    pip install cairosvg
-    pip install django-jsonfield
+    pip install -r requirements.txt
 
 You'll also need to install pycairo to use cairosvg. Seems like the easiest way is to install it in the system path, and then link into the virtualenv:
     [[http://stackoverflow.com/questions/11491268/install-pycairo-in-virtualenv]]
+
+## check the tests work
+
+python manage.py test
+
+## setup initial db
+
+python manage.py syncdb
+
+or (will remove all the old pngs, svgs, gcodes, destroy db, create db, create superuser, setup default pipelines)
+
+python reboot.py
 
 ## Try running a server
 
@@ -47,6 +63,4 @@ You'll also need to install pycairo to use cairosvg. Seems like the easiest way 
 
 If there are database problems, I've been trashing the DB and starting again, using this command:
     
-    rm db/testsite.sqlite; python manage.py syncdb --noinput; python manage.py createsuperuser --username=admin --email=joe@example.com ; python manage.py runserver
-
-You still have to put the password in by hand, but it's the quickest way I've found to reset the DB.
+python reboot.py

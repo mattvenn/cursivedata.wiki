@@ -37,7 +37,11 @@ exit
 
 ## Install some libraries
 The main difficulty is getting the right pySVG version as the classnames have changed :(
+Install this using the following command:
+    pip install http://pysvg.googlecode.com/svn/branches/oldclassnames/pySVG
+(this installs a branch of the 0.2.2 version, with the old classnames)
 
+Now, the rest can be installed from the requirements file:
     pip install -r requirements.txt
 
 You'll also need to install pycairo to use cairosvg. Seems like the easiest way is to install it in the system path, and then link into the virtualenv:

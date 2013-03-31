@@ -47,6 +47,17 @@ Now, the rest can be installed from the requirements file:
 You'll also need to install pycairo to use cairosvg. Seems like the easiest way is to install it in the system path, and then link into the virtualenv:
     [[http://stackoverflow.com/questions/11491268/install-pycairo-in-virtualenv]]
 
+## PyCAM
+
+oh, and you'll also need to install pycam, and preferably make it appear at /usr/bin/pycam as that's hardcoded. 
+
+Depending on OS, this might also mean ensuring that "inkscape" is on the path as a command line app. 
+
+The good news is, you can sack off trying to build the hopelessly outdated GTK bindings. It'll fail if you just run "pycam" but if you try something like:
+    pycam data/output/4_partial.svg --export-gcode tmp.gc --process-path-strategy=engrave
+then that should work without GTK stuff installed.
+
+
 ## check the tests work
 
 python manage.py test

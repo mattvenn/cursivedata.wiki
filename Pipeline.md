@@ -26,3 +26,9 @@ this moves the drawing in the x and y axis (mm)
 ### Width
 
 If this is not set to the same as the width of the output, then the drawing will be scaled.
+
+## Example
+
+You have an 800mm robot, but you're using an A3 sheet in it hanging portrait. You want to leave a border so you want the output to be a 250mm square. 
+
+Press `auto size` to find the drawable size of the robot. In my case it's 380mm. 380 - 250 = 130mm. So to find how much of an X shift I need, I divide this by 2 to get 65mm. Then I choose to lower the drawing by 100mm. 

@@ -5,3 +5,24 @@ Each pipeline has a reference to a [[DataStore]] object.
 When a [[DataStore]] object gets new data in, it wakes up it's associated Pipeline to see if there is enough data to run.
 
 When the pipeline is updated, it fetches the [[DataStore]], the [[Generator]] and the generator's parameters and state. If the generator has enough data to run, it does and the resulting image is added to the [[Endpoint]].
+
+# Controls
+
+## Autosize
+
+Autosize will choose the largest drawing size the chosen endpoint can use. For a robot, this will be substantially smaller than the actual dimensions of the robot.
+
+## Update Size
+
+You can set the width and height of the output drawing manually (for example your paper size).
+After setting, press the `update size` button.
+
+## Update Print Location
+
+### X and Y offset
+
+this moves the drawing in the x and y axis (mm)
+
+### Width
+
+If this is not set to the same as the width of the output, then the drawing will be scaled.

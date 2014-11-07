@@ -29,6 +29,8 @@ If this is not set to the same as the width of the output, then the drawing will
 
 ## Example
 
-You have an 800mm robot, but you're using an A3 sheet in it hanging portrait. You want to leave a border so you want the output to be a 250mm square. 
+I have an 800mm robot, but I'm using an A3 sheet in portrait. I want to leave a border so my final drawing should be 250mm square. 
 
-Press `auto size` to find the drawable size of the robot. In my case it's 380mm. 380 - 250 = 130mm. So to find how much of an X shift I need, I divide this by 2 to get 65mm. Then I choose to lower the drawing by 100mm. 
+I press `auto size` to find the drawable size of the robot. In my case it's 380mm by 405mm. To find how much I have to shift the drawing, I subtract 250 from 380 to get 130. Divide by 2 and I need to set x offset to 65mm. I want some space at the top of the paper, so I try 100mm for y offset.
+
+*confusing* The size of the output drawing is set in the top width. The width later down in the control settings should really be called scale. I set them both to 250mm so there is no scaling. If I set the first to 250mm, but the second to 125mm then even if my generator tries to draw a 250mm wide line, it will be halved because of the scaling.
